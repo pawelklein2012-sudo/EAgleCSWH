@@ -1,8 +1,0 @@
-﻿cl : wiersz polecenia  warning D9025: przesłanianie "/sdl" przez " /GS-"
-  main.cpp
-  Trwa generowanie kodu
-  92 of 2290 functions ( 4.0%) were compiled, the rest were copied from previous compilation.
-    76 functions were new in current compilation
-    56 functions had inline decision re-evaluated but remain unchanged
-  Zakończono generowanie kodu
-  bo7.vcxproj -> C:\Users\Testowanko\Desktop\testowanko\ai-cs\x64\Release\bo7.exe
