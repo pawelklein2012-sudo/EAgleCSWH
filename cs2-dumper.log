@@ -1,0 +1,4 @@
+13:34:14 [INFO] found 16 buttons
+13:34:14 [INFO] found 111 interfaces across 31 modules
+13:34:14 [ERROR] outdated pattern: dwSensitivity
+13:34:15 [ERROR] outdated pattern: dwPlantedC4
